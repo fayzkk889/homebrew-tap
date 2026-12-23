@@ -8,26 +8,26 @@
 class Lore < Formula
   desc "Local-first, cited cross-agent memory engine and MCP server for AI assistants"
   homepage "https://loredev.co"
-  version "0.11.0-rc.2"
+  version "0.11.0-rc.4"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/fayzkk889/lore/releases/download/v0.11.0-rc.2/lore_0.11.0-rc.2_darwin_arm64.tar.gz"
-      sha256 "ded336d43ca1c281ca6de7e6baf28648ce429999335ae926dc6ed828c997a125"
+      url "https://github.com/fayzkk889/lore/releases/download/v0.11.0-rc.4/lore_0.11.0-rc.4_darwin_arm64.tar.gz"
+      sha256 "a59a5771356ae36b6c0434c22f8bce1cccf6bab8dd36990c2ea90b026a95dcb8"
     else
-      url "https://github.com/fayzkk889/lore/releases/download/v0.11.0-rc.2/lore_0.11.0-rc.2_darwin_amd64.tar.gz"
-      sha256 "4eaea2d71a7323df6ebc96136362964882c5433a9cfe1854df37959d0e6d4b46"
+      url "https://github.com/fayzkk889/lore/releases/download/v0.11.0-rc.4/lore_0.11.0-rc.4_darwin_amd64.tar.gz"
+      sha256 "ca0dab27704824fb91abefbf541bf77a2084cbb682d66c86804a84af38a77f22"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fayzkk889/lore/releases/download/v0.11.0-rc.2/lore_0.11.0-rc.2_linux_arm64.tar.gz"
-      sha256 "6c74f095edfc1d6413ac94ea5a10a03c580a95e81948cc6236cbcd235079a3dc"
+      url "https://github.com/fayzkk889/lore/releases/download/v0.11.0-rc.4/lore_0.11.0-rc.4_linux_arm64.tar.gz"
+      sha256 "04c5fbcb90dd44e4059188c03c1e10ce0a262d687a68485031884cd704cfeb24"
     else
-      url "https://github.com/fayzkk889/lore/releases/download/v0.11.0-rc.2/lore_0.11.0-rc.2_linux_amd64.tar.gz"
-      sha256 "c44ccca433a0d6518a8d0102faf8997dee15390e1baed466a70dc7f5cf11f711"
+      url "https://github.com/fayzkk889/lore/releases/download/v0.11.0-rc.4/lore_0.11.0-rc.4_linux_amd64.tar.gz"
+      sha256 "d134a6f36d9853f6ffa1e4cd4567b63092725d2661f0ee683d32186d06e15814"
     end
   end
 
